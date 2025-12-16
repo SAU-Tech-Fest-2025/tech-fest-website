@@ -61,7 +61,7 @@ export default function Home() {
         
         {/* Glitch Title */}
         <h1 className="text-6xl md:text-9xl font-black font-orbitron mb-6 leading-none tracking-tighter text-white drop-shadow-[0_0_15px_rgba(34,211,238,0.5)]">
-          FUTURE <br />
+          SAU FEST <br />
           <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-blue-600 to-purple-600">
             RELOADED
           </span>
